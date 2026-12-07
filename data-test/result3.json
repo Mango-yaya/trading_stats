@@ -1,7 +1,12 @@
 {
- "time_utc": "2026-12-04T19:19:51.513369",
+ "time_utc": "2026-12-07T23:56:32.019807",
  "results": {
   "shibor_overnight": [
+   {
+    "REPORT_DATE": "2026-12-07 00:00:00",
+    "IR_RATE": 1.26,
+    "CHANGE_RATE": 0.5
+   },
    {
     "REPORT_DATE": "2026-12-04 00:00:00",
     "IR_RATE": 1.255,
@@ -11,18 +16,13 @@
     "REPORT_DATE": "2026-12-03 00:00:00",
     "IR_RATE": 1.265,
     "CHANGE_RATE": -0.7
-   },
-   {
-    "REPORT_DATE": "2026-12-02 00:00:00",
-    "IR_RATE": 1.272,
-    "CHANGE_RATE": -1.3
    }
   ],
   "fr_fdr": {
    "error": "KeyError('records')"
   },
   "gc_quotes": {
-   "error": "<HTTPError 502: 'Bad Gateway'>"
+   "error": "URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out'))"
   }
  }
 }
