@@ -1,7 +1,12 @@
 {
- "time_utc": "2026-12-07T23:56:32.019807",
+ "time_utc": "2026-12-08T21:59:46.622219",
  "results": {
   "shibor_overnight": [
+   {
+    "REPORT_DATE": "2026-12-08 00:00:00",
+    "IR_RATE": 1.2565,
+    "CHANGE_RATE": -0.35
+   },
    {
     "REPORT_DATE": "2026-12-07 00:00:00",
     "IR_RATE": 1.26,
@@ -11,18 +16,22 @@
     "REPORT_DATE": "2026-12-04 00:00:00",
     "IR_RATE": 1.255,
     "CHANGE_RATE": -1
-   },
-   {
-    "REPORT_DATE": "2026-12-03 00:00:00",
-    "IR_RATE": 1.265,
-    "CHANGE_RATE": -0.7
    }
   ],
   "fr_fdr": {
    "error": "KeyError('records')"
   },
   "gc_quotes": {
-   "error": "URLError(TimeoutError('_ssl.c:1063: The handshake operation timed out'))"
+   "1.204001": {
+    "name": "GC001",
+    "rate_now": 0.95,
+    "rate_prev": 1.015
+   },
+   "1.204007": {
+    "name": "GC007",
+    "rate_now": 1.21,
+    "rate_prev": 1.275
+   }
   }
  }
 }
