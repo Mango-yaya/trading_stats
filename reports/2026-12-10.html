@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>宏观资金面一页纸 · 2026年11月11日</title>
+<style>
+  :root{
+    --ink:#1a2430;
+    --ink-2:#4a5866;
+    --ink-3:#7a8794;
+    --navy:#1b3f66;
+    --blue:#2f6fa8;
+    --blue-l:#eaf1f8;
+    --gold:#a8802c;
+    --gold-l:#f7f1e3;
+    --line:#e3e7ec;
+    --bg:#f2f4f7;
+    --red:#b3352b;
+    --green:#2e7d6f;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.8;
+    word-break:break-word;
+    overflow-x:hidden;
+  }
+  .paper{
+    max-width:820px;
+    margin:0 auto;
+    background:#fff;
+    padding:34px 40px 40px;
+    box-shadow:0 1px 3px rgba(20,35,55,.06);
+  }
+  /* ---------- header ---------- */
+  .hd{border-bottom:2px solid var(--navy);padding-bottom:16px;margin-bottom:26px;}
+  .hd-kicker{font-size:12px;letter-spacing:.18em;color:var(--gold);font-weight:600;margin-bottom:6px;}
+  .hd h1{font-size:26px;line-height:1.35;margin:0 0 8px;font-weight:700;color:var(--navy);letter-spacing:.01em;}
+  .hd-meta{font-size:13px;color:var(--ink-3);line-height:1.7;}
+  .hd-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+  .tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:3px;background:var(--blue-l);color:var(--navy);border:1px solid #d3e2ef;}
+  .tag.gold{background:var(--gold-l);color:var(--gold);border-color:#e8dcc2;}
+  /* ---------- sections ---------- */
+  section{margin:0 0 30px;}
+  .sec-h{display:flex;align-items:baseline;gap:10px;border-left:4px solid var(--navy);padding-left:11px;margin:0 0 14px;}
+  .sec-h .num{font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.08em;}
+  .sec-h h2{font-size:19px;margin:0;font-weight:700;color:var(--navy);letter-spacing:.01em;}
+  p{margin:0 0 12px;}
+  .lead{font-size:15.5px;color:var(--ink-2);}
+  /* ---------- 结论摘要 ---------- */
+  ol.sum{margin:0;padding-left:0;list-style:none;counter-reset:s;}
+  ol.sum li{
+    position:relative;
+    padding:0 0 0 30px;
+    margin-bottom:13px;
+    counter-increment:s;
+    font-size:16px;
+  }
+  ol.sum li::before{
+    content:counter(s);
+    position:absolute;left:0;top:4px;
+    width:21px;height:21px;line-height:21px;
+    text-align:center;font-size:12px;font-weight:700;
+    color:#fff;background:var(--navy);border-radius:2px;
+  }
+  ol.sum li b{color:var(--navy);}
+  .verdict{
+    margin-top:16px;padding:14px 16px;background:var(--gold-l);
+    border-left:3px solid var(--gold);font-size:15.5px;color:#5c4a24;
+  }
+  .verdict b{color:#8a6420;}
+  /* ---------- 温度计 ---------- */
+  .thermo{width:100%;border-collapse:collapse;font-size:15px;}
+  .thermo th{
+    text-align:left;font-size:12.5px;font-weight:600;color:var(--ink-3);
+    letter-spacing:.06em;padding:0 10px 8px;border-bottom:1.5px solid var(--navy);
+  }
+  .thermo td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+  .thermo td:first-child{font-weight:600;color:var(--navy);width:29%;}
+  .pill{display:inline-block;font-size:13px;padding:2px 10px;border-radius:11px;white-space:nowrap;font-weight:600;}
+  .pill.loose{background:#e8f2ee;color:var(--green);}
+  .pill.neutral{background:#eef1f4;color:#55636f;}
+  .pill.tight{background:#f8ebe9;color:var(--red);}
+  .sum-row{margin-top:14px;padding:13px 16px;background:var(--blue-l);border:1px solid #d3e2ef;border-radius:4px;font-size:15.5px;}
+  .sum-row b{color:var(--navy);}
+  /* ---------- 维度卡 ---------- */
+  .dim{border:1px solid var(--line);border-radius:5px;padding:16px 18px;margin-bottom:14px;background:#fcfcfd;}
+  .dim-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap;}
+  .dim-t{font-size:16.5px;font-weight:700;color:var(--navy);}
+  .dim dl{margin:0;}
+  .dim .row{display:flex;gap:10px;padding:6px 0;border-top:1px dashed #e8ebef;font-size:15px;line-height:1.75;}
+  .dim .row:first-child{border-top:none;}
+  .dim .k{flex:0 0 62px;color:var(--ink-3);font-size:13.5px;padding-top:2px;}
+  .dim .v{flex:1;color:var(--ink-2);}
+  .dim .v em{font-style:normal;color:var(--ink);font-weight:600;}
+  /* ---------- 图 ---------- */
+  .fig{border:1px solid var(--line);border-radius:5px;padding:14px 12px 10px;margin:0 0 12px;background:#fff;}
+  .fig-t{font-size:14.5px;font-weight:700;color:var(--navy);margin:0 0 2px;padding-left:2px;}
+  .fig-s{font-size:12px;color:var(--ink-3);margin:0 0 8px;padding-left:2px;}
+  .fig svg{display:block;width:100%;height:auto;}
+  .fig-note{font-size:11.5px;color:var(--ink-3);line-height:1.65;margin:8px 2px 0;}
+  .read p{font-size:15.5px;color:var(--ink-2);}
+  .read b{color:var(--ink);}
+  /* ---------- 推演 ---------- */
+  .hzn{border-left:3px solid var(--blue);padding:2px 0 2px 14px;margin-bottom:18px;}
+  .hzn h3{font-size:15.5px;margin:0 0 6px;color:var(--navy);font-weight:700;}
+  .hzn p{margin:0 0 8px;font-size:15.5px;color:var(--ink-2);}
+  .hzn .kpi{font-size:14px;color:var(--ink-3);background:#f6f8fa;border-radius:3px;padding:8px 11px;line-height:1.75;}
+  .hzn .kpi b{color:var(--navy);}
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-size:12.5px;color:var(--ink-3);line-height:1.85;}
+  footer b{color:var(--ink-2);}
+  /* ---------- mobile ---------- */
+  @media (max-width:680px){
+    .paper{padding:18px 14px 26px;}
+    body{font-size:16px;line-height:1.8;}
+    .hd{padding-bottom:13px;margin-bottom:22px;}
+    .hd h1{font-size:22px;}
+    .hd-meta{font-size:12.5px;}
+    .sec-h h2{font-size:18px;}
+    ol.sum li{font-size:15.5px;padding-left:27px;}
+    .verdict{font-size:15px;padding:12px 13px;}
+    /* 表格转卡片 */
+    table.thermo{display:block;width:100%;}
+    table.thermo thead{display:none;}
+    table.thermo tbody{display:block;width:100%;}
+    table.thermo tr{
+      display:block;width:100%;
+      background:#fff;border:1px solid var(--line);border-radius:10px;
+      padding:12px 14px 10px;margin-bottom:10px;
+    }
+    table.thermo td{
+      display:flex;justify-content:flex-start;align-items:flex-start;gap:6px;
+      width:100%;padding:5px 0;border:none;font-size:15px;
+    }
+    table.thermo td::before{
+      content:attr(data-label);
+      flex:0 0 70px;color:var(--ink-3);font-size:13.5px;font-weight:400;
+    }
+    table.thermo td:first-child{
+      display:block;width:100%;
+      font-size:17px;font-weight:700;color:var(--blue);
+      padding:0 0 8px;margin-bottom:6px;border-bottom:1px dashed var(--line);
+    }
+    table.thermo td:first-child::before{display:none;}
+    .dim{padding:14px 13px;}
+    .dim .row{display:block;padding:7px 0;}
+    .dim .k{display:block;padding:0 0 1px;font-size:13px;}
+    .dim .v{display:block;}
+    .fig{padding:12px 8px 10px;}
+    .fig-t{font-size:14px;}
+    .hzn{padding-left:12px;}
+  }
+</style>
+</head>
+<body>
+<div class="paper">
+<header class="hd">
+  <div class="hd-kicker">MACRO LIQUIDITY · DAILY</div>
+  <h1>宏观资金面一页纸</h1>
+  <div class="hd-meta">报告日：2026年12月10日（星期四）｜数据截至：18:00，OMO为央行公告口径，Shibor与FR／FDR为当日定盘；DR001、DR007、R001收盘加权值截至发稿未获CFETS发布，图1以FDR001当日定盘代理并注明，不以昨日值冒充今日值<br>政策利率锚：隔夜逆回购操作利率 <b>1.25%</b>（今日与前日持平，7天逆回购已退出日常操作，隔夜品种成为唯一常态化投放工具）</div>
+  <div class="hd-tags"><span class="tag">综合：均衡偏松</span><span class="tag">隔夜锚1.25%常态化</span><span class="tag gold">税期前 T–3</span></div>
+</header>
+
+  <!-- ============ 1 结论摘要 ============ -->
+  <section>
+    <div class="sec-h"><span class="num">01</span><h2>结论摘要</h2></div>
+    <ol class="sum">
+      <li>央行开展<b>2445亿元</b>隔夜逆回购（利率1.25%）并全额满足一级交易商需求，对冲2425亿元到期，单日<b>净投放20亿元</b>，为连续第二日净投放。</li>
+      <li>Shibor隔夜持平<b>1.252%</b>、7天升0.9BP至<b>1.28%</b>、14天降0.1BP至1.284%，短端在政策利率下沿横盘，隔夜已无下行空间。</li>
+      <li>GC001回落至<b>1.305%</b>、较昨收下行约10BP，与隔夜价差收敛至<b>5.5BP</b>，交易所端溢价修复，跨年备付压力尚未显性化。</li>
+      <li>明日有<b>2445亿元</b>隔夜逆回购与<b>1000亿元</b>1M国库定存到期，合计约3445亿元，续作力度是首个观察点。</li>
+      <li>债市延续强势：10年国债下行1BP至<b>1.525%</b>、30年下行1.45BP至1.943%，天津地方债5年期一般债中标1.31%、需求平稳。</li>
+    </ol>
+    <div class="verdict">
+      <b>核心判断：</b>资金面<b>量松价稳、隔夜贴锚</b>：短端低波动延续，真正的考验在<b>12月15日</b>——税期截止、缴准与6000亿元买断式到期同日，三重叠加，预计波动可控而非趋势收紧。
+    </div>
+  </section>
+
+  <!-- ============ 2 分维度分析 ============ -->
+  <section>
+    <div class="sec-h"><span class="num">02</span><h2>分维度分析</h2></div>
+    <div class="dim">
+      <div class="dim-h"><span class="dim-t">① 央行公开市场操作</span><span class="pill neutral">中性</span></div>
+      <div class="row"><span class="k">现状</span><span class="v">开展2445亿元隔夜逆回购、操作利率1.25%，全额满足一级交易商需求；当日到期2425亿元，<b>净投放20亿元</b>（前一日净投放570亿元）。</span></div><div class="row"><span class="k">驱动</span><span class="v">跨月回笼压力已释放，央行转为小额净投放维持隔夜在锚附近；投放量基本贴着到期量，属被动续作而非主动加量。</span></div><div class="row"><span class="k">关键指标</span><span class="v">投放2445亿元／到期2425亿元／净投放+20亿元；投标量＝中标量＝2445亿元，无流标；逆回购余额约2445亿元，隔夜T+1到期。</span></div><div class="row"><span class="k">判断</span><span class="v">数量上「按需足额」、价格上「钉住1.25%」，政策意图是维持隔夜低波动，尚未释放跨年加码信号。</span></div><div class="row"><span class="k">风险</span><span class="v">若投放量持续等于到期量，月末财政支出前缺乏增量，隔夜可能被跨年需求推升至1.30%上方。</span></div>
+    </div>
+    <div class="dim">
+      <div class="dim-h"><span class="dim-t">② 央行货币政策</span><span class="pill loose">偏松</span></div>
+      <div class="row"><span class="k">现状</span><span class="v">政策利率完成换锚，隔夜逆回购1.25%成为唯一基准；12月4日3个月期买断式加量续作8000亿元，当月净投放3000亿元。</span></div><div class="row"><span class="k">驱动</span><span class="v">12月7日中央政治局会议定调「适度宽松的货币政策」；同业活期存款利率由约1.4%降至约1.25%，银行负债成本下行，LPR下调条件逐步积累。</span></div><div class="row"><span class="k">关键指标</span><span class="v">隔夜逆回购利率1.25%持稳、7天期零投放；3M买断式净投放+3000亿元；1Y AAA存单1.38%；11月MLF与买断式合计净回笼5000亿元。</span></div><div class="row"><span class="k">判断</span><span class="v">框架转向「短端价格锚＋中期数量呵护」，收长放短兼顾跨年备付与长端稳定，短期降息概率不高。</span></div><div class="row"><span class="k">风险</span><span class="v">机构普遍预期2027年隔夜利率下调至1.10%；若中央经济工作会议释放增量刺激或基金分红免税取消，宽货币预期可能阶段性反转。</span></div>
+    </div>
+    <div class="dim">
+      <div class="dim-h"><span class="dim-t">③ 银行间货币市场</span><span class="pill neutral">中性</span></div>
+      <div class="row"><span class="k">现状</span><span class="v">Shibor隔夜持平<b>1.252%</b>、7天升0.9BP至1.28%、14天降0.1BP至1.284%、1个月降0.1BP至1.3645%；前一交易日DR007收1.2685%，为近79个月低位。</span></div><div class="row"><span class="k">驱动</span><span class="v">大行净融出规模回升，非银资金部分跳过回购直接增配存单，回购市场分层收敛；跨年备付开始询价但成交尚不拥挤。</span></div><div class="row"><span class="k">关键指标</span><span class="v">Shibor O/N 1.252%（0BP）／1W 1.28%（+0.9BP）／2W 1.284%（-0.1BP）／1M 1.3645%（-0.1BP）；DR001月内中枢预计1.25%—1.30%。</span></div><div class="row"><span class="k">判断</span><span class="v">隔夜贴锚、7天微升，属健康的跨年过渡结构，价格端对利好的反应已接近饱和，边际变量在<b>量</b>而不在价。</span></div><div class="row"><span class="k">风险</span><span class="v">DR001与R001分层若在税期走阔，非银跨年成本将快速上行；当日收盘加权值未获取，需以次日报价校准。</span></div>
+    </div>
+    <div class="dim">
+      <div class="dim-h"><span class="dim-t">④ 交易所货币市场</span><span class="pill loose">偏松</span></div>
+      <div class="row"><span class="k">现状</span><span class="v">上交所1天国债逆回购（GC001）收<b>1.305%</b>，较昨收1.408%下行约10BP；GC007约1.30%，交易所资金价格同步回落。</span></div><div class="row"><span class="k">驱动</span><span class="v">权益放量上涨（沪指半日涨1.05%、创业板涨3.28%）未挤压交易所流动性，银行间宽松外溢至非银，打新与杠杆需求尚未集中释放。</span></div><div class="row"><span class="k">关键指标</span><span class="v">GC001 1.305%（-10.3BP）；与银行间隔夜价差约5.5BP，较前期15BP明显收窄；高出政策利率5.5BP。</span></div><div class="row"><span class="k">判断</span><span class="v">交易所溢价收敛、与银行间同向转松，此前「银行间宽、交易所紧」的分化基本修复，跨年压力尚未定价。</span></div><div class="row"><span class="k">风险</span><span class="v">若权益续涨引发打新与两融杠杆需求，GC001可能重回1.4%上方，非银跨年成本将再次抬升。</span></div>
+    </div>
+    <div class="dim">
+      <div class="dim-h"><span class="dim-t">⑤ 缴税缴款缴准</span><span class="pill tight">偏紧</span></div>
+      <div class="row"><span class="k">现状</span><span class="v">本周（12/7—11）政府债净缴款预计约<b>2032亿元</b>（国债712亿、地方债1319亿），低于上周2340亿元；12月15日为纳税申报截止日兼缴准日。</span></div><div class="row"><span class="k">驱动</span><span class="v">月中税款集中入库使银行体系可用资金短暂减少，叠加缴准冻结，形成月内第一个资金缺口窗口。</span></div><div class="row"><span class="k">关键指标</span><span class="v">税期截止12月15日（星期二）；缴准日12月15日、12月25日；本周政府债计划发行约3101亿元；1000亿元1M国库定存12月11日到期。</span></div><div class="row"><span class="k">判断</span><span class="v">税期扰动属季节性，但今年与<b>6000亿元买断式到期同日</b>，缺口叠加效应强于往年同期。</span></div><div class="row"><span class="k">风险</span><span class="v">若央行对买断式缩量续作，隔夜或上探1.30%—1.35%，7天与跨年品种同步抬升。</span></div>
+    </div>
+    <div class="dim">
+      <div class="dim-h"><span class="dim-t">⑥ 月末季末节假日</span><span class="pill tight">偏紧</span></div>
+      <div class="row"><span class="k">现状</span><span class="v">距年末剩约15个交易日，跨年资金押利率成交<b>1.60%—1.63%</b>、押信用1.68%—1.70%，跨年价格已开始定价。</span></div><div class="row"><span class="k">驱动</span><span class="v">银行年末考核与备付需求上升，非银跨年融资集中释放；央行已提前通过3个月期买断式投放可跨年资金。</span></div><div class="row"><span class="k">关键指标</span><span class="v">跨年押利率1.60%—1.63%、押信用1.68%—1.70%，较隔夜溢价约35—45BP；3M买断式净投放3000亿元；1Y存单1.38%。</span></div><div class="row"><span class="k">判断</span><span class="v">跨年成本高于隔夜约35—40BP，属正常季节性溢价，尚未出现恐慌性抢筹，年末财政支出是主要缓冲。</span></div><div class="row"><span class="k">风险</span><span class="v">12月下旬若财政拨付不及预期，跨年最后一周资金价格可能跳升；银行集中补负债或推1Y存单至1.42%上方。</span></div>
+    </div>
+    <div class="dim">
+      <div class="dim-h"><span class="dim-t">⑦ 一级市场债券发行</span><span class="pill loose">偏松</span></div>
+      <div class="row"><span class="k">现状</span><span class="v">天津发行5年期一般债，中标<b>1.31%</b>、边际倍数2.29—2.69倍；20年专项2.05%—2.12%、30年2.08%，全场倍数分化明显（1.07—8.00倍）。</span></div><div class="row"><span class="k">驱动</span><span class="v">12月政府债供给进入收尾，预计净融资约<b>7800亿元</b>，较11月1.2万亿元明显回落；地方债结存限额使用接近尾声。</span></div><div class="row"><span class="k">关键指标</span><span class="v">12月国债净融资约5800亿元、地方债约2000亿元；本周政府债计划发行约3101亿元，环比大幅下降；超长地方债利差约14BP。</span></div><div class="row"><span class="k">判断</span><span class="v">供给压力边际缓解，配置盘承接力尚可，招标利率未明显走高，对资金面抽水效应减弱。</span></div><div class="row"><span class="k">风险</span><span class="v">30年地方债利差仍偏阔，若险资止盈卖出增加，超长端招标走弱可能带动收益率反弹并间接抬升缴款需求。</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 3 图表 ============ -->
+  <section>
+    <div class="sec-h"><span class="num">03</span><h2>图表与解读</h2></div>
+    <div class="fig">
+      <div class="fig-t">图 1　当日主要货币市场利率对比</div>
+      <div class="fig-s">单位：%　红色虚线为隔夜逆回购操作利率（政策利率锚）</div>
+      <svg viewBox="0 0 420 148" width="100%" role="img" aria-label="当日主要货币市场利率对比"><line x1="160.5" y1="16" x2="160.5" y2="122" stroke="#eef1f4"/><line x1="225" y1="16" x2="225" y2="122" stroke="#eef1f4"/><line x1="289.5" y1="16" x2="289.5" y2="122" stroke="#eef1f4"/><line x1="179.226" y1="16" x2="179.226" y2="122" stroke="#b3352b" stroke-dasharray="5 3" stroke-width="1.2"/><text x="179.226" y="138" font-size="11" fill="#b3352b" text-anchor="middle">政策利率 1.25%</text><text x="90" y="35" font-size="12.5" fill="#4a5866" text-anchor="end">FDR001</text><rect x="96" y="24" width="83.2258" height="15" fill="#1b3f66" rx="1.5"/><text x="185.226" y="36" font-size="12" fill="#1a2430" font-weight="600">1.2500</text><text x="90" y="69" font-size="12.5" fill="#4a5866" text-anchor="end">Shibor 隔夜</text><rect x="96" y="58" width="86.5548" height="15" fill="#1b3f66" rx="1.5"/><text x="188.555" y="70" font-size="12" fill="#1a2430" font-weight="600">1.2520</text><text x="90" y="103" font-size="12.5" fill="#4a5866" text-anchor="end">GC001</text><rect x="96" y="92" width="174.774" height="15" fill="#a8802c" rx="1.5"/><text x="276.774" y="104" font-size="12" fill="#1a2430" font-weight="600">1.3050</text></svg>
+      <div class="fig-note">图1口径：单位%。DR001、DR007、R001当日收盘加权值截至18:00未获CFETS发布，为避免以昨日值替代，本图以当日银银间定盘<b>FDR001</b>（1.25%）代理隔夜银行间价格，与收盘加权通常存在1BP以内差异；Shibor隔夜为当日11:00定盘1.252%；GC001为上交所1天期国债逆回购当日收盘价1.305%。红色虚线为隔夜逆回购操作利率1.25%。</div>
+    </div>
+    <div class="fig">
+      <div class="fig-t">图 2　Shibor 隔夜（近 16 个交易日）</div>
+      <div class="fig-s">单位：%　红色虚线为政策利率锚 1.25%</div>
+      <svg viewBox="0 0 400 210" width="100%" role="img" aria-label="Shibor隔夜走势"><line x1="34" y1="158.296" x2="384" y2="158.296" stroke="#eef1f4"/><line x1="34" y1="144.593" x2="384" y2="144.593" stroke="#eef1f4"/><line x1="34" y1="130.889" x2="384" y2="130.889" stroke="#eef1f4"/><line x1="34" y1="117.185" x2="384" y2="117.185" stroke="#eef1f4"/><line x1="34" y1="103.481" x2="384" y2="103.481" stroke="#eef1f4"/><line x1="34" y1="130.889" x2="384" y2="130.889" stroke="#b3352b" stroke-dasharray="5 3" stroke-width="1.2"/><text x="382" y="125.889" font-size="11" fill="#b3352b" text-anchor="end">政策利率 1.25%</text><polyline fill="none" stroke="#1b3f66" stroke-width="1.8" points="34,117.185 57.2,115.541 80.4,114.444 103.6,98 126.8,102.111 150,99.3704 173.2,89.7778 196.4,65.1111 219.6,82.9259 242.8,100.741 266,110.333 289.2,124.037 312.4,117.185 335.6,121.981 358.8,128.148 382,128.148"/><circle cx="382" cy="128.148" r="2.8" fill="#1b3f66"/><text x="382" y="121.148" font-size="11.5" fill="#1a2430" font-weight="600" text-anchor="end">1.2520</text><text x="34" y="198" font-size="11" fill="#8b98a5">11-19</text><text x="382" y="198" font-size="11" fill="#8b98a5" text-anchor="end">12-10</text></svg>
+      <div class="fig-note">图2口径：Shibor隔夜近16个交易日走势，数据源为东方财富数据中心接口直连，单位%；红色虚线为1.25%政策利率锚，用于观察资金价格相对锚位的偏离。今日1.252%，与前日持平。</div>
+    </div>
+
+    <div class="read">
+      <p><b>解读：</b>图1中Shibor隔夜1.252%、FDR001 1.25%与锚位几乎重合，<b>银行间隔夜已几乎没有溢价</b>，价格端利好反应接近饱和；GC001回落至1.305%、仅高出政策利率5.5BP，<b>交易所端溢价同步收敛</b>，此前「银行间宽、交易所紧」的分化基本修复。图2显示Shibor隔夜自11月末1.31%回落后在1.25%上方横盘、斜率明显放缓，短端变量已从<b>价</b>转向<b>量</b>——12月15日税期叠加6000亿元买断式到期，一旦续作缩量，平坦曲线会最先在最前端走陡。</p>
+    </div>
+  </section>
+
+  <!-- ============ 4 未来推演 ============ -->
+  <section>
+    <div class="sec-h"><span class="num">04</span><h2>未来推演</h2></div>
+    <div class="hzn">
+      <h3>未来 1–5 个交易日（12/11–12/17）</h3>
+      <p>周四2445亿元隔夜与1000亿元国库定存到期，12月15日税期截止、缴准与6000亿元6个月期买断式到期同日，资金面由「宽松」转向「均衡」；隔夜在1.25%上方小幅加价，7天品种波动更大，中枢上移2—3BP属正常季节性。</p>
+      <div class="kpi">DR001 1.25%→1.27%；DR007 1.27%→1.30%</div>
+    </div>
+    <div class="hzn">
+      <h3>未来 1–2 周（12/18–12/25）</h3>
+      <p>税期走款结束后资金面重回宽松，下旬财政集中支出补充银行体系流动性；12月25日4000亿元MLF到期叠加缴准日构成月内第二个缺口，但财政投放可对冲大部分，预计DR001中枢回落至1.25%附近。</p>
+      <div class="kpi">买断式续作比例；1Y存单1.37%—1.40%；DR007回落至1.25%—1.28%</div>
+    </div>
+    <div class="hzn">
+      <h3>税期后（12/26 起至跨年）</h3>
+      <p>跨年最后一周为全年最敏感窗口，非银备付需求集中释放，隔夜可能脉冲至1.40%以上、跨年押信用冲击1.80%；若央行提前公告跨年投放（买断式或国库定存），可显著平抑波动，跨年后利率迅速回落、7天以上品种率先修复。</p>
+      <div class="kpi">跨年押利率成交区间；GC001是否冲高至1.8%；央行跨年投放公告时点</div>
+    </div>
+  </section>
+
+  <!-- ============ 5 免责 ============ -->
+  <footer>
+数据来源：中国人民银行公开市场业务公告、全国银行间同业拆借中心（Shibor与FR／FDR定盘）、上海证券交易所、新华财经、上海证券报·中国证券网、中国货币网、东方财富数据中心。<br>口径说明：OMO为央行公告口径——今日投放2445亿元隔夜逆回购、到期2425亿元、净投放20亿元；隔夜逆回购T+1到期，明日到期2445亿元，另加1000亿元1个月期国库现金定存到期，合计约3445亿元（未计买断式）。DR001、DR007、R001当日收盘加权值截至18:00未见CFETS发布，图1以FDR001定盘代理并已标注，不以昨日值替代。GC001为上交所1天期国债逆回购当日收盘价1.305%（昨收1.408%）。税期、缴准日期以税务部门与央行公告为准。<br>免责声明：本报告由程序基于公开信息自动生成，仅用于内部信息跟踪，不构成任何投资建议；数据以官方发布为准，可能存在延迟或误差，据此操作风险自担。
+  </footer>
+
+  </div>
+</body>
+</html>
