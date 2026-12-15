@@ -1,28 +1,37 @@
 {
- "time_utc": "2026-12-12T03:36:06.202963",
+ "time_utc": "2026-12-15T07:51:48.212776",
  "results": {
   "shibor_overnight": [
+   {
+    "REPORT_DATE": "2026-12-15 00:00:00",
+    "IR_RATE": 1.252,
+    "CHANGE_RATE": -0.1
+   },
+   {
+    "REPORT_DATE": "2026-12-14 00:00:00",
+    "IR_RATE": 1.253,
+    "CHANGE_RATE": -0.2
+   },
    {
     "REPORT_DATE": "2026-12-11 00:00:00",
     "IR_RATE": 1.255,
     "CHANGE_RATE": 0.3
-   },
-   {
-    "REPORT_DATE": "2026-12-10 00:00:00",
-    "IR_RATE": 1.252,
-    "CHANGE_RATE": 0
-   },
-   {
-    "REPORT_DATE": "2026-12-09 00:00:00",
-    "IR_RATE": 1.252,
-    "CHANGE_RATE": -0.45
    }
   ],
   "fr_fdr": {
    "error": "KeyError('records')"
   },
   "gc_quotes": {
-   "error": "<HTTPError 502: 'Bad Gateway'>"
+   "1.204001": {
+    "name": "GC001",
+    "rate_now": 0.965,
+    "rate_prev": 1.03
+   },
+   "1.204007": {
+    "name": "GC007",
+    "rate_now": 1.195,
+    "rate_prev": 1.275
+   }
   }
  }
 }
