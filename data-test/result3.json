@@ -1,5 +1,5 @@
 {
- "time_utc": "2026-12-16T04:49:14.647581",
+ "time_utc": "2026-12-16T19:59:35.721466",
  "results": {
   "shibor_overnight": [
    {
@@ -22,16 +22,7 @@
    "error": "KeyError('records')"
   },
   "gc_quotes": {
-   "1.204001": {
-    "name": "GC001",
-    "rate_now": 1.12,
-    "rate_prev": 0.965
-   },
-   "1.204007": {
-    "name": "GC007",
-    "rate_now": 1.25,
-    "rate_prev": 1.195
-   }
+   "error": "<HTTPError 502: 'Bad Gateway'>"
   }
  }
 }
