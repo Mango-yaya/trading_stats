@@ -1,7 +1,12 @@
 {
- "time_utc": "2026-12-16T19:59:35.721466",
+ "time_utc": "2026-12-17T16:47:12.652770",
  "results": {
   "shibor_overnight": [
+   {
+    "REPORT_DATE": "2026-12-17 00:00:00",
+    "IR_RATE": 1.2751,
+    "CHANGE_RATE": 1.91
+   },
    {
     "REPORT_DATE": "2026-12-16 00:00:00",
     "IR_RATE": 1.256,
@@ -11,11 +16,6 @@
     "REPORT_DATE": "2026-12-15 00:00:00",
     "IR_RATE": 1.252,
     "CHANGE_RATE": -0.1
-   },
-   {
-    "REPORT_DATE": "2026-12-14 00:00:00",
-    "IR_RATE": 1.253,
-    "CHANGE_RATE": -0.2
    }
   ],
   "fr_fdr": {
