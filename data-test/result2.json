@@ -1,5 +1,5 @@
 {
- "time_utc": "2026-12-17T16:49:52.744504",
+ "time_utc": "2026-12-18T16:27:40.545136",
  "findings": {
   "eastmoney_reportNames": [],
   "eastmoney_api_tests": {},
@@ -12,13 +12,13 @@
   "repo_quotes": {
    "GC001_1.204001": {
     "name": "GC001",
-    "now": 0.118,
-    "prev": 0.104
+    "now": 0.1425,
+    "prev": 0.118
    },
    "GC007_1.204007": {
     "name": "GC007",
-    "now": 0.1305,
-    "prev": 0.1225
+    "now": 0.136,
+    "prev": 0.1305
    },
    "R-001_2.204001": {
     "name": null,
