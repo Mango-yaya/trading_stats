@@ -1,5 +1,5 @@
 {
- "time_utc": "2026-12-18T16:24:12.337130",
+ "time_utc": "2026-12-21T19:52:34.022026",
  "probes": {
   "chinamoney_shibor": {
    "error": "<HTTPError 404: 'Not Found'>"
@@ -13,8 +13,7 @@
    "sample": "{\"version\":null,\"result\":null,\"success\":false,\"message\":\"报表配置不存在,RPT_SHIBOR_DATA\",\"code\":9501}"
   },
   "eastmoney_quote_gc001": {
-   "http": 200,
-   "sample": "{\"rc\":0,\"rt\":4,\"svr\":177622160,\"lt\":2,\"full\":1,\"dlmkts\":\"8,10,128\",\"dsc\":\"0\",\"data\":{\"f43\":1425,\"f57\":\"204001\",\"f58\":\"GC001\",\"f60\":1180,\"f169\":245,\"f170\":2076}}"
+   "error": "<HTTPError 502: 'Bad Gateway'>"
   },
   "cls_telegraph": {
    "error": "<HTTPError 404: 'Not Found'>"
