@@ -1,7 +1,12 @@
 {
- "time_utc": "2026-12-30T17:52:38.264007",
+ "time_utc": "2026-12-31T18:00:18.164068",
  "results": {
   "shibor_overnight": [
+   {
+    "REPORT_DATE": "2026-12-31 00:00:00",
+    "IR_RATE": 1.3573,
+    "CHANGE_RATE": 10.43
+   },
    {
     "REPORT_DATE": "2026-12-30 00:00:00",
     "IR_RATE": 1.253,
@@ -11,11 +16,6 @@
     "REPORT_DATE": "2026-12-29 00:00:00",
     "IR_RATE": 1.256,
     "CHANGE_RATE": 0.3
-   },
-   {
-    "REPORT_DATE": "2026-12-28 00:00:00",
-    "IR_RATE": 1.253,
-    "CHANGE_RATE": 1.5
    }
   ],
   "fr_fdr": {
@@ -24,13 +24,13 @@
   "gc_quotes": {
    "1.204001": {
     "name": "GC001",
-    "rate_now": 1.58,
-    "rate_prev": 1.59
+    "rate_now": 1.215,
+    "rate_prev": 1.58
    },
    "1.204007": {
     "name": "GC007",
-    "rate_now": 1.51,
-    "rate_prev": 1.52
+    "rate_now": 1.325,
+    "rate_prev": 1.51
    }
   }
  }
